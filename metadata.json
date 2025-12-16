@@ -1,0 +1,8 @@
+{
+  "name": "CDC Secure Training Attendance",
+  "description": "A secure, biometric-enabled attendance tracking system for CDC training sessions with AI-powered reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
